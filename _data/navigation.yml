@@ -44,6 +44,8 @@ side:
         url: /categories/AI/Recommender_Systems/
       - title: "RL"
         url: /categories/AI/RL/
+      - title: "Generative AI"
+        url: /categories/AI/Generative_AI/
 counts:
   - title: "카테고리"
     use: true
